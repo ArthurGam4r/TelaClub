@@ -1,4 +1,4 @@
-# TelaClub
+# TelaClub - Resumidamente:
 Sala de transmissão de tela + chat de voz e texto para jogar/assistir com amigos. Vídeo e voz ponto a ponto (WebRTC), funciona em LAN ou VPN (ZeroTier, Radmin VPN(Recomendado), OpenRad, NordVPN Meshnet). Node.js, sem banco de dados.
 
 # 📺 TelaClub
