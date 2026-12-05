@@ -77,3 +77,6 @@ via AudioWorklet. Frontend em um único `index.html`, sem frameworks.
 
 ## Créditos
 Redução de ruído por IA: RNNoise (Xiph.Org, BSD-3-Clause), empacotado por Jitsi / @timephy/rnnoise-wasm (Apache-2.0).
+
+SE QUISER DOAR:
+https://nubank.com.br/cobrar/1g66o1/6b138050-79a7-4181-bcb7-a14758daebac
